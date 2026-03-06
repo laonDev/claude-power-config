@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(*)",
+      "Edit(*)",
+      "Write(*)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(sudo *)",
+      "Bash(chmod 777 *)",
+      "Bash(curl * | sh)",
+      "Bash(wget * | sh)",
+      "Bash(eval *)",
+      "Bash(base64 * | sh)",
+      "Bash(> ~/.ssh/*)",
+      "Bash(> ~/.bashrc)",
+      "Bash(> ~/.zshrc)"
+    ]
+  }
+}
